@@ -1,4 +1,4 @@
-package com.example.a211301_nelson_lab4.ui.theme
+package com.example.a211301_nelson_project1.ui.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle

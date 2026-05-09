@@ -1,4 +1,4 @@
-package com.example.a211301_nelson_lab4.ui.theme
+package com.example.a211301_nelson_project1.ui.theme
 
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
@@ -97,7 +97,7 @@ data class ColorFamily(
 )
 
 @Composable
-fun A211301_Nelson_Lab4Theme(
+fun A211301_Nelson_Project1Theme(
     darkTheme: Boolean = isSystemInDarkTheme(),
     // Dynamic color is available on Android 12+
     dynamicColor: Boolean = true,

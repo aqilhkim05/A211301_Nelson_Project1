@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.a211301_nelson_lab4"
+    namespace = "com.example.a211301_nelson_project1"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.example.a211301_nelson_lab4"
+        applicationId = "com.example.a211301_nelson_project1"
         minSdk = 24
         targetSdk = 35
         versionCode = 1

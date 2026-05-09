@@ -1,4 +1,4 @@
-package com.example.a211301_nelson_lab4
+package com.example.a211301_nelson_project1
 
 import org.junit.Test
 
